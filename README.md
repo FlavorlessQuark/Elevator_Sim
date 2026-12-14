@@ -41,8 +41,9 @@ Adding a stop is just setting one bit in the right set. Requests have to be plac
 
 This design also keeps memory use low and predictable. All elevators live in one contiguous array, and each one's stops fit in fixed-size bitsets. Unlike a `std::vector` or `std::deque`, nothing grows, reallocates or touches the heap during the simulation.
 
-!(./EV1.png)[""]
+![](./EV1.png))
 
-!(./EV2.png)[""]
+![](./EV2.png))
 
-!(./EV3.png)[""]
+![](./EV3.png))
+
