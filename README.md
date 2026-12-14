@@ -45,5 +45,5 @@ This design also keeps memory use low and predictable. All elevators live in one
 
 ![](./EV2.png))
 
-![](./EV3.png))
+![](./EV4.png))
 
